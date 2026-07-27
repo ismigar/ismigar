@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Ismael García
 
-<!--
-**ismigar/ismigar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build local-first, open-source tools for people and teams that want to own their knowledge, files and workflows.
 
-Here are some ideas to get you started:
+## Gnosi
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Gnosi](https://gnosi.temenosismael.org) is a self-hostable workspace for notes, knowledge, references and collaboration. It uses portable Markdown files and is designed as a sovereign alternative to closed knowledge SaaS products.
+
+- [Try Gnosi](https://gnosi.temenosismael.org)
+- [Explore the source code](https://github.com/ismigar/Gnosi)
+- [Support its development](https://github.com/sponsors/ismigar)
+
+I also write and work on philosophy, technology and the commons at [temenosismael.org](https://temenosismael.org).
